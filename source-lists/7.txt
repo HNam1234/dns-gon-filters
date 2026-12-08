@@ -1,9 +1,9 @@
 [Adblock Plus 2.0]
-! Version: 20261207181819096
+! Version: 20261208132156614
 ! id: D4028CDD-3D39-4624-ACC7-8140F4EC3888
 ! Title: ABPVN List
-! Last modified: 07 Dec 2026 18:18:19 UTC+7
-! Diff-Path: patches/20261207181819096.patch#abpvn
+! Last modified: 08 Dec 2026 13:21:56 UTC+7
+! Diff-Path: patches/20261208132156614.patch#abpvn
 ! Diff-Expires: 60 minutes
 ! Expires: 1 days (update frequency)
 !
@@ -145,7 +145,7 @@ $popup,domain=truyenfull.live
 ||iamcdn.net/players/playhydraxs.min.js
 ||iili.io^*.gif$image,domain=phimtuoitho.tv
 ||image.cdend.com^*.gif$image,domain=www.pumpcrate.com
-||imagedelivery.net^$image,domain=motphimchilll.buzz
+||imagedelivery.net^$image,domain=motphimchilll.help
 ||images.tuyensinh247.com^*.gif$third-party
 ||img.iketqua.com^*.gif$image
 ||img.lazcdn.com^*.gif$image,domain=tctruyen.org
@@ -169,9 +169,6 @@ $popup,domain=truyenfull.live
 ||nettruyenar.com/public/assets/js/pop$script,~third-party
 ||nettruyenviet10.com/assets/js/ads/$script
 ||nettruyenviet10.com/assets/js/pop$script
-||newoneinoldoneout.pro/banners-web/$image,domain=nettruyenar.com|nettruyenviet10.com
-||newoneinoldoneout.pro/popup$script,domain=nettruyenar.com|nettruyenviet10.com
-||newoneinoldoneout.pro/zrlosadr.js$script,domain=nettruyenar.com
 ||nhipcaudautu.vn/*gafin$script
 ||nhipcaudautu.vn/Media/*.gif
 ||onewayind.com/uploads/*-www.worldsbiggestwaterslide.com-*.
@@ -595,7 +592,7 @@ motchilltvphim.com,subnhanh.plus###popup_banner_beta
 motchilltvphim.com,subnhanh.plus##.sda-catfish
 motchillw.ac##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 motchillxe.cc##.overlay-1
-motphimchilll.buzz###catfish_ad_top
+motphimchilll.help###catfish_ad_top
 motphimz.to##.bg-black\/70.justify-center.items-center.flex.z-\[9999\].inset-0.fixed
 nettruyen17s.com##.ad_info
 nettruyen17s.com##.ads_insert_shop
@@ -943,7 +940,7 @@ www.vnjpclub.com#@#.adunit
 @@||cdn.adxcontent.com/vlxx/vl-inplayer-adx.js
 @@||pagead2.googlesyndication.com^$domain=gaingon3d.com|cap3.video|qmh.garden
 docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
-||ads.bizwd.net^$image,domain=centromdh.com
+||ads.bizwd.net^$image,domain=enpanovara.com
 ||agtcmuohbt.in^
 ||blogger.googleusercontent.com^*.gif$image,domain=www.gvnvh18z.com
 ||bullionglidingscuttle.com/lv/esnk/2031811/code.js$domain=lxmanga.top,rewrite=abp-resource:blank-js
@@ -1006,6 +1003,7 @@ docufind.org.uk/wp-content/themes/vlxx/js/*-adx.js$script
 !---------- ABPVN Adult Element Hide ---------------
 18tube.uk##.ads-gated
 @@||lxmanga.top$generichide
+binphim.net,sexmupxinh.net,sexhihi9x.biz,phimsexvungchom.com##.xx-ads
 buomtv.guru##._1vguhxv.cosll6e._3yp41v.row-3.lgy>._1lbf8q9
 buomtv.guru##._1vguhxv.cwzsl22.czdj0j5.c1skg1w3.c1q1n9rc.c1f8a55r.c2wbcgy.c1qs0lzc.cq980mc.cosll6e.cjq7bud.c10dklm2.c1xtmnwt.dlnefd1
 buomtv.guru##._9xtpcl.c1mnguco.c9pdtme.c1q1n9rc.c1f8a55r.c2wbcgy.c1qs0lzc.cq980mc.cosll6e.cxngf0m.c199xq07.c1xtmnwt
@@ -1020,12 +1018,12 @@ buomtv.guru##.pointer-events-auto.block
 buomtv.guru##.zbgpvb19.zbgpvb16.zbgpvbj.zbgpvbh.zbgpvbg.zbgpvbf.zbgpvbe.zbgpvb1
 cap3.video,qmh.garden###catfish-ad-banner
 cap3.video,qmh.garden#@##ad-wrapper
-centromdh.com###popup-ad-box
-centromdh.com##.banner-ad
 cliphot69.garden###custom_html-42
 cliphotvn69.com,dynadot.rsocdomains.com,cliphot69.garden,www.gvnvh18z.com,phimsexhayvne.com,sayhentai.cx,xamvn.help,sexviet69.cc##.float-ck-center-lt
 damconuong.cafe##.catfish-ad
 damconuong.cafe##a[rel="nofollow"]
+enpanovara.com###popup-ad-box
+enpanovara.com##.banner-ad
 fullcliphot.org##div#recent-content:nth-of-type(1)
 fullcliphot.org,fulllivehot.us,clipphot.co##.cashfish
 fullcliphot.org,fulllivehot.us,clipphot.co##.mini-player
@@ -1055,7 +1053,7 @@ phim18hd.site##.cash-fish-pc
 phim18hd.site##.preload-pc
 phim18hd.site##.top-mobile-banner
 phim18hd.site##.under-player-pc-banner
-phimsexsuong3x.net,sexhihi3x.com,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
+phimsexsuong3x.net,sexhihi9x.biz,javhdz.shop,laalmirchitakeaway.co.uk##.catfish-bottom
 phimsexvungchom.com###vl-header-wrapper
 phimsexvungchom.com##.vl-underplayer-wrapper
 phimsexvungchom.com##body {overflow: auto !important}
@@ -1082,7 +1080,7 @@ rphang.land##div.samCodeUnit[data-position="footer_fixed"]
 rphang.land##div.samItem:has(video.topmobileads)
 sayhentai.cx#@#.c-ads
 sexmupxinh.net##.catfix
-sexmupxinh.net,sexhihi3x.com,laalmirchitakeaway.co.uk##.catfish-top
+sexmupxinh.net,sexhihi9x.biz,laalmirchitakeaway.co.uk##.catfish-top
 sexphimhayw.pro,xphimsexvl.com##.quangcaomobile
 sextop.asia##div[style^="position:fixed;inset:0px;z-index:100000;"]
 sextop.asia,dynadot.rsocdomains.com###video_player ~ div[id]
@@ -1133,5 +1131,4 @@ xnhau.sale##.fp-ui>div[style]
 xnhau.sale##.sponsor
 xnhau.sale##.spot
 xnxx.com###content-ad-top-zone
-xphimsex.vip,sexmupxinh.net,sexhihi3x.com,phimsexvungchom.com##.xx-ads
 zpic.org##.ad-banner
